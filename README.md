@@ -34,6 +34,14 @@ Limpar e analisar os dados, responder perguntas de negócio e apresentar os resu
 - **Excel:** tabelas dinâmicas e resumo
 - **Power BI:** dashboard final
 
+## Limpeza dos dados
+
+| Problema | Quantidade | Decisão |
+|---|---|---|
+| Linhas duplicadas | 165 | Removidas |
+| Idade acima de 100 anos | 5 | Removidas (valores impossíveis) |
+| Tempo de emprego de 123 anos | 2 | Removidas (valores impossíveis) |
+
 ## Etapas do projeto
 
 - [x] Carregamento e limpeza dos dados
